@@ -1,0 +1,21 @@
+# GenRentals — Netlify Clean URL Redirects
+
+/about          /about.html         200
+/services       /services.html      200
+/faq            /faq.html           200
+/contact        /contact.html       200
+/sitemap        /sitemap.html       200
+
+/services/power-tools-rental        /services/power-tools-rental.html        200
+/services/generator-welding-rental  /services/generator-welding-rental.html  200
+/services/mini-heavy-generator      /services/mini-heavy-generator.html      200
+/services/construction-equipment    /services/construction-equipment.html    200
+/services/cutting-drilling          /services/cutting-drilling.html          200
+/services/maintenance-repair        /services/maintenance-repair.html        200
+/services/scaffolding-rental        /services/scaffolding-rental.html        200
+/services/air-compressor            /services/air-compressor.html            200
+/services/electrical-tools          /services/electrical-tools.html          200
+/services/site-support              /services/site-support.html              200
+
+# Catch-all 404
+/*              /404.html           404

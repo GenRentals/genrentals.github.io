@@ -1,0 +1,131 @@
+{
+  "rewrites": [
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/services",
+      "destination": "/services.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/sitemap",
+      "destination": "/sitemap.html"
+    },
+    {
+      "source": "/services/power-tools-rental",
+      "destination": "/services/power-tools-rental.html"
+    },
+    {
+      "source": "/services/generator-welding-rental",
+      "destination": "/services/generator-welding-rental.html"
+    },
+    {
+      "source": "/services/mini-heavy-generator",
+      "destination": "/services/mini-heavy-generator.html"
+    },
+    {
+      "source": "/services/construction-equipment",
+      "destination": "/services/construction-equipment.html"
+    },
+    {
+      "source": "/services/cutting-drilling",
+      "destination": "/services/cutting-drilling.html"
+    },
+    {
+      "source": "/services/maintenance-repair",
+      "destination": "/services/maintenance-repair.html"
+    },
+    {
+      "source": "/services/scaffolding-rental",
+      "destination": "/services/scaffolding-rental.html"
+    },
+    {
+      "source": "/services/air-compressor",
+      "destination": "/services/air-compressor.html"
+    },
+    {
+      "source": "/services/electrical-tools",
+      "destination": "/services/electrical-tools.html"
+    },
+    {
+      "source": "/services/site-support",
+      "destination": "/services/site-support.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "X-DNS-Prefetch-Control",
+          "value": "on"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/js/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, s-maxage=86400"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept-Encoding"
+        }
+      ]
+    }
+  ]
+}
